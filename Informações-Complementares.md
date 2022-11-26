@@ -7,7 +7,7 @@ O objetivo do projeto é analisar o tráfego aéreo de todos os aeroportos do Br
 * Documentar as conclusões da análise em um artigo
 
 # Resultado Esperado
-Conseguir identificar quais estados têm menos conexão direta com os outros e consequentemente necessitam de maior número de escalas 
+Conseguir identificar quais estados têm menos conexões diretas com os outros e consequentemente necessitam de maior número de escalas 
 
 # Necessidade
 Aprender a aplicar as bibliotecas e acessar as informações necessárias para chegar à conclusão desejada
