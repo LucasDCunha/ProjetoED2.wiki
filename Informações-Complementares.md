@@ -1,5 +1,5 @@
 # Objetivo 
-O objetivo do projeto é avaliar o tráfego aéreo de todos os aeroportos do Brasil durante o mês de Agosto/2022
+O objetivo do projeto é analisar o tráfego aéreo de todos os aeroportos do Brasil durante o mês de Agosto/2022
 
 # Escopo
 * Criação de um grafo para visualizar as rotas aéreas
