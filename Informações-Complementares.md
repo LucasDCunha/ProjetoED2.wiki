@@ -3,11 +3,11 @@ O objetivo do projeto é analisar o tráfego aéreo de todos os aeroportos do Br
 
 # Escopo
 * Criação de um grafo para visualizar as rotas aéreas
-* Analisar o fluxo aéreo entre os estados brasileiros
+* Analisar o fluxo aéreo entre os aeroportos
 * Documentar as conclusões da análise em um artigo
 
 # Resultado Esperado
-Conseguir identificar quais estados têm menos conexões diretas com os outros e consequentemente necessitam de maior número de escalas 
+Conseguir identificar quais aeroportos têm mais e menos conexões de caminho mínimo com outros aeroportos
 
 # Necessidade
 Aprender a aplicar as bibliotecas e acessar as informações necessárias para chegar à conclusão desejada
